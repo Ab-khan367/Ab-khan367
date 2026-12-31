@@ -1,6 +1,6 @@
 # 👋 Hey there! I'm Muhammad Abdullah
 
-🎓 **AI/ML Engineer | Backend Developer**
+🎓 **AI/ML Engineer | Backend Developer | Ai agents and automations**
 
 Welcome to my GitHub!
 I'm an AI/ML Engineer with experience in machine learning, backend development, and generative & agentic AI. I enjoy building and deploying end-to-end ML models, developing REST APIs with FastAPI, and integrating LLM-powered features using LangChain, LangGraph, prompt engineering, and RAG techniques. I hold a **BS in Data Science from UET Peshawar** (CGPA: 3.76).
